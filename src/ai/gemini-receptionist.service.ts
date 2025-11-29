@@ -4,7 +4,7 @@ import { GoogleGenAI } from '@google/genai';
 @Injectable()
 export class GeminiReceptionistService {
   private client = new GoogleGenAI({
-    apiKey: "AIzaSyC0lbv1tcea3k6UUviPiGYY2G8H6GxUyNk",
+    apiKey: "AIzaSyAOl3i4f0TKsFckXOoodgENwlejthq8T5c",
   });
 
   private readonly systemPrompt = `
